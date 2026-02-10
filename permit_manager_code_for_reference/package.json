@@ -20,7 +20,7 @@
     "@sinclair/typebox": "^0.32.30",
     "amqplib": "^0.10.3",
     "dotenv": "^16.4.5",
-    "fastify": "^4.26.2",
+    "fastify": "^5.7.3",
     "fastify-plugin": "^4.5.1",
     "pino": "^9.3.2"
   },
